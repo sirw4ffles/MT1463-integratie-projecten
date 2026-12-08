@@ -1,0 +1,66 @@
+{
+    "MAIN DIMENSIONS": {
+        "Loa_m": 70.0,
+        "B_m": 24.0,
+        "H_m": 13.0,
+        "Lpp_at_85%H_m": 65.6185,
+        "Lwl_m": 69.6534,
+        "X_midship_aft_m": 21.6213,
+        "X_midship_fwd_m": 30.8735,
+        "Bilge_Radius_m": 1.0
+    },
+    "DRAUGHT DATA": {
+        "T_moulded_m": 9.5,
+        "T_aft_m": 9.5,
+        "T_fwd_m": 9.5,
+        "heel_deg": 0.0
+    },
+    "WATERLINE ENTRANCE ANGLE": {
+        "Waterline_Entrace_angle_deg": 52.1542,
+        "Location_of_WEA_%Bwl": 30.0,
+        "XYZ_location_of_WEA_m": [
+            64.1276,
+            3.6,
+            9.5
+        ]
+    },
+    "VOLUME RELATED DATA (MOULDED)": {
+        "Buoyant_Volume_m3": 10563.7476,
+        "Total_Volume_m3": 15436.7013,
+        "COB_m": [
+            31.9109,
+            0.0,
+            5.1567
+        ],
+        "COV_Total_m": [
+            31.2287,
+            0.0,
+            7.0871
+        ],
+        "Cb_pp": 0.768,
+        "Cb_wl": 0.7235
+    },
+    "DATA OF UNDERWATER AREAS (MOULDED)": {
+        "Water_Plane_Area_m2": 1339.6332,
+        "COF_m": [
+            29.8351,
+            -0.0,
+            9.5
+        ],
+        "Inertia_WPA_around_COF_m4": [
+            45970.7946,
+            447956.4986,
+            493927.2932
+        ],
+        "Wetted_Shell_Area_m2": 2323.5057,
+        "Wetted_Transom_Area_m2": 24.9582,
+        "Am_m2": 189.4741
+    },
+    "_export_info": {
+        "created": "2026-10-15T17:35:00.360179+02:00",
+        "source_file": "MT1463_HullGenerator_V3.42.gh",
+        "group": 98,
+        "version": 1,
+        "subversion": 4
+    }
+}
