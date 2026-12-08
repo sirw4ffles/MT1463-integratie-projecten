@@ -1,0 +1,56 @@
+{
+    "Tank1": {
+        "Volume_water_ballast_m3": 0.0,
+        "COV_WB_m": 0.0,
+        "Height_of_WB_%_of_h_tank": 0.0,
+        "Tank_lxbxh_m": [
+            68.5179,
+            7.7398,
+            13.0
+        ],
+        "Area_WB_plane_m2": 0.0,
+        "COA_WB_plane_m": 0.0,
+        "Inertia_WB_plane_m4": 0.0
+    },
+    "Tank2": {
+        "Volume_water_ballast_m3": 0.0,
+        "COV_WB_m": 0.0,
+        "Height_of_WB_%_of_h_tank": 0.0,
+        "Tank_lxbxh_m": [
+            20.0,
+            8.0,
+            13.0
+        ],
+        "Area_WB_plane_m2": 0.0,
+        "COA_WB_plane_m": 0.0,
+        "Inertia_WB_plane_m4": 0.0
+    },
+    "Tank3": {
+        "Volume_water_ballast_m3": 2510.3781,
+        "COV_WB_m": [
+            31.4382,
+            -6.7068,
+            4.6644
+        ],
+        "Height_of_WB_%_of_h_tank": 65.0,
+        "Tank_lxbxh_m": [
+            68.5179,
+            7.7398,
+            13.0
+        ],
+        "Area_WB_plane_m2": 377.5632,
+        "COA_WB_plane_m": 377563.1876,
+        "Inertia_WB_plane_m4": [
+            1344.3499,
+            106998.8266,
+            108343.1765
+        ]
+    },
+    "_export_info": {
+        "created": "2026-10-15T17:35:00.407643+02:00",
+        "source_file": "MT1463_HullGenerator_V3.42.gh",
+        "group": 98,
+        "version": 1,
+        "subversion": 4
+    }
+}
