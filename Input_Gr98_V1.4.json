@@ -1,0 +1,51 @@
+{               
+    "CONSTANTS": {         
+        "SPECIFIC_GRAVITY_STEEL": 7850 ,    
+        "SPECIFIC_GRAVITY_SEAWATER": 1025     
+    },          
+    "main_dimensions": {         
+        "_source": "MainShipParticulars_*.json" ,    
+        "is_ship_shape": true     
+    },          
+    "ship_construction": {         
+        "_source1": "HullAreaData_*.csv" ,    
+        "_source2": "TankBHD_Data_*.csv" ,    
+        "shell_thickness_mm": 20 ,    
+        "stern_thickness_mm": 10 ,    
+        "bulkhead_thickness_mm": 10 ,    
+        "stiffening_factor": 2.1     
+    },          
+    "tanks": {         
+        "_source1": "TankData_*.json" ,    
+        "_source2": "Tank?_Diagram_Volume_*.csv" ,    
+        "_source3": "Tank?_Diagram_Waterplane_*.csv " ,    
+        "_note_source3": "vanaf deelopdracht 3" ,    
+        "nr_wb_tanks": 3     
+    },          
+    "crane": {         
+        "has_crane": true ,    
+        "swl_kg": null ,    
+        "tp_in_hook": true ,    
+        "weight_tp_in_crane_ton": 230 ,    
+        "length_cranehouse_m": 4 ,    
+        "pivot_height_m": 1 ,    
+        "length_jib_m": 32.5 ,    
+        "slewing_angle_deg": 270 ,    
+        "jib_angle_deg": 60 ,    
+        "lcg_cranehouse_m": 39.000 ,    
+        "tcg_cranehouse_m": -2.000     
+    },          
+    "deckcargo": {         
+        "weight_transition_piece_ton": 230 ,    
+        "transition_pieces":  [     
+          { "lcg_m":   22.825 ,  "tcg_m":  -6.000  },
+          { "lcg_m":   31.325 ,  "tcg_m":  -6.000  },
+          { "lcg_m":   46.675 ,  "tcg_m":  -6.000  },
+          { "lcg_m":   55.175 ,  "tcg_m":  -6.000  },
+          { "lcg_m":   null ,  "tcg_m":  null  },
+          { "lcg_m":   null ,  "tcg_m":  null  },
+          { "lcg_m":   null ,  "tcg_m":  null  },
+          { "lcg_m":   null ,  "tcg_m":  null  }
+        ]      
+     }         
+}              
